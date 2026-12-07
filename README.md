@@ -256,18 +256,21 @@ These limitations were incorporated into the investment recommendation rather th
 
 ---
 
+
 ## 📁 9. Project Deliverables
 
 | File | Description |
 |---|---|
-| `01_ERD.pdf` | Data architecture, entity relationships and data quality documentation |
-| `02_analysis.sql` | SQL analytical queries |
-| `03_analysis.ipynb` | Executed analytical notebook and documented findings |
-| `04_model.xlsx` | Financial model, investment appraisal and sensitivity analysis |
-| `05_pack.pbix` | Interactive Power BI executive report |
-| `06_board_paper.pdf` | Strategic investment board paper |
-| `07_presentation.pdf` | Executive presentation |
-| `images/` | Power BI dashboard screenshots |
+| [📄 01_ERD.pdf](./01_ERD.pdf) | Data architecture, entity relationships and data quality documentation |
+| [💻 02_analysis.sql](./02_analysis.sql) | SQL analytical queries |
+| [📓 03_analysis.ipynb](./03_analysis.ipynb) | Executed analytical notebook and documented findings |
+| [📈 04_model.xlsx](./04_model.xlsx) | Financial model, investment appraisal and sensitivity analysis |
+| [📊 05_pack.pbix](./05_pack.pbix) | Interactive Power BI executive report |
+| [📋 06_board_paper.pdf](./06_board_paper.pdf) | Strategic investment board paper |
+| [📽️ 07_presentation.pdf](./07_presentation.pdf) | Executive presentation |
+| [🖼️ Dashboard Screenshots](./images/) | Power BI dashboard screenshots |
+
+**Viewing instructions:** PDF documents, SQL queries and notebook outputs can be viewed directly on GitHub, subject to GitHub's rendering support. Download the Excel financial model and Power BI report to explore their interactive functionality using Microsoft Excel and Power BI Desktop.
 
 ---
 
