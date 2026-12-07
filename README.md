@@ -67,6 +67,14 @@ Key data volumes included:
 
 Data preparation included primary and foreign key validation, grain definition, relationship mapping, reconciliation and documentation of data quality exceptions.
 
+### 🗄️ Entity Relationship Diagram (ERD)
+
+The entity relationship diagram illustrates the analytical data architecture, including 13 core tables, primary keys, foreign keys and relationship cardinalities across commercial, receivables, inventory and financial data.
+
+![Sizwe Coffee Entity Relationship Diagram](./images/05_erd.png)
+
+**[📄 View complete ERD and data quality documentation](./01_ERD.pdf)**
+
 ---
 
 ## 🔍 4. Analytical Methodology
